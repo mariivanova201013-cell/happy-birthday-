@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>С днём рождения, Вадим</title>
+  <style>
+    /* (оставь свой CSS как есть) */
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      margin: 0;
+      height: 100vh;
+      background: #f4d7c9;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .container {
+      background: rgba(255,255,255,0.85);
+      padding: 45px;
+      border-radius: 22px;
+      max-width: 720px;
+      z-index: 2;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+    }
+    h1 {
+      font-size: 46px;
+      color: #0a1f44;
+      margin-bottom: 25px;
+    }
+    p {
+      font-size: 18px;
+      color: #0a1f44;
+      margin-bottom: 18px;
+    }
+    .btn {
+      margin-top: 30px;
+      padding: 14px 32px;
+      font-size: 18px;
+      background: #0a1f44;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #06142f;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>С днём рождения, Вадим!</h1>
+    <p>Пусть этот день будет самым счастливым 🎂</p>
+
+    <!-- Здесь плеер -->
+    <audio id="birthdayAudio" src="happy_birthday_song.mp3"></audio>
+
+    <button class="btn" onclick="playMusic()">Нажми сюда</button>
+  </div>
+
+  <script>
+    function playMusic() {
+      const audio = document.getElementById('birthdayAudio');
+      audio.play();
+    }
+  </script>
+
+</body>
+</html>
